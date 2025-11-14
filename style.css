@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+body{
+    background-color: black;
+}
+.all{
+    width: 500px;
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    background-color: white ;
+    padding-top: 20px; 
+}
+footer{
+    width: 800px;
+     background-color: #fff;
+     margin: 50px auto;
+}
+h3{
+    font-size: 26px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.contact{
+    width: 33.3%;
+    padding-left: 20px;
+    text-align: center;
+    margin-right: 40px;
+}
+.links{
+    width: 33.3%;
+    text-align: center      ;
+}
+.follow{
+    width: 33%;
+    text-align: center;
+}
+.follow li{
+    display: inline-block;
+    font-size: 25px;
+}
+.bottom{
+    display: block;
+    width: 100%;
+    background-color: chocolate;
+    text-align: center;
+    font-size: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 15px;
+}
+
+.links ul{
+    text-align: center;
+    list-style-type: none;
+}
+
+.list li{
+    width: auto;
+    text-align: center;
+    list-style-type: none;
+    padding: 7px;
+}
+.follow{
+    text-align: center;
+}
+.follow li i{
+    font-size: 40px;
+}
+.link li a{
+    flex-direction: column;
+    
+    
+}
+
+@media screen and (max-width:450px) {
+    footer{
+        width: 800px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    
+}
+
